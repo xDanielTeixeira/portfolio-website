@@ -3,7 +3,7 @@
 Personal portfolio of Daniel Teixeira — a static site (plain HTML/CSS/JS, no build step)
 deployed on GitHub Pages.
 
-**Live:** https://danielmteixeirawork-prog.github.io/portfolio-website/
+**Live:** https://xdanielteixeira.github.io/portfolio-website/
 
 ## Structure
 
