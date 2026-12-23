@@ -129,8 +129,8 @@ function copyText(text, successMessage) {
       run: function () { copyText('danielteixeira00@outlook.pt', 'Copied email to clipboard'); }
     },
     {
-      label: 'Open GitHub', hint: 'github.com/danielmteixeirawork-prog',
-      run: function () { window.open('https://github.com/danielmteixeirawork-prog', '_blank', 'noopener'); }
+      label: 'Open GitHub', hint: 'github.com/xDanielTeixeira',
+      run: function () { window.open('https://github.com/xDanielTeixeira', '_blank', 'noopener'); }
     },
     {
       label: 'Open LinkedIn', hint: 'linkedin.com/in/daniel-teixeira',
